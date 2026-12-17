@@ -1,0 +1,715 @@
+fileFormatVersion: 2
+guid: 646b5bd95c74be044bd57d26fe79d20e
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4515640293786877818
+    second: elfo_0
+  - first:
+      213: 1550283761117369492
+    second: elfo_1
+  - first:
+      213: 3578393309895483542
+    second: elfo_2
+  - first:
+      213: -1997815705139742881
+    second: elfo_3
+  - first:
+      213: 211257275883805792
+    second: elfo_4
+  - first:
+      213: -5194843407545344820
+    second: elfo_5
+  - first:
+      213: 2671395840976446819
+    second: elfo_6
+  - first:
+      213: 3866887307665408027
+    second: elfo_7
+  - first:
+      213: 3875512655670249920
+    second: elfo_8
+  - first:
+      213: -5870564258057067642
+    second: elfo_9
+  - first:
+      213: 1304926872313462839
+    second: elfo_10
+  - first:
+      213: 2064128751391905645
+    second: elfo_11
+  - first:
+      213: -8817929536118546733
+    second: elfo_12
+  - first:
+      213: 3697269003560633783
+    second: elfo_13
+  - first:
+      213: -1297012699040630126
+    second: elfo_14
+  - first:
+      213: -5490819652823673893
+    second: elfo_15
+  - first:
+      213: -4444222802335547183
+    second: elfo_16
+  - first:
+      213: 6209047098562121505
+    second: elfo_17
+  - first:
+      213: -7893014175857618736
+    second: elfo_18
+  - first:
+      213: 8115432236148930114
+    second: elfo_19
+  - first:
+      213: -1224808463588880785
+    second: elfo_20
+  - first:
+      213: 6112907518877400460
+    second: elfo_21
+  - first:
+      213: 6593065797396952021
+    second: elfo_22
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 512
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: elfo_0
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 456
+        width: 81
+        height: 152
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6808463e3193551c0800000000000000
+      internalID: -4515640293786877818
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: elfo_1
+      rect:
+        serializedVersion: 2
+        x: 146
+        y: 457
+        width: 94
+        height: 133
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4941572fdd6b38510800000000000000
+      internalID: 1550283761117369492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: elfo_2
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 470
+        width: 93
+        height: 139
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69064f691c109a130800000000000000
+      internalID: 3578393309895483542
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: elfo_3
+      rect:
+        serializedVersion: 2
+        x: 387
+        y: 468
+        width: 57
+        height: 140
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f57f27873355644e0800000000000000
+      internalID: -1997815705139742881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: elfo_4
+      rect:
+        serializedVersion: 2
+        x: 488
+        y: 456
+        width: 21
+        height: 135
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06c55458f598ee200800000000000000
+      internalID: 211257275883805792
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: elfo_5
+      rect:
+        serializedVersion: 2
+        x: 534
+        y: 443
+        width: 85
+        height: 152
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cccda7db17538e7b0800000000000000
+      internalID: -5194843407545344820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: elfo_6
+      rect:
+        serializedVersion: 2
+        x: 650
+        y: 454
+        width: 87
+        height: 140
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3656bdb1d54b21520800000000000000
+      internalID: 2671395840976446819
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: elfo_7
+      rect:
+        serializedVersion: 2
+        x: 753
+        y: 447
+        width: 66
+        height: 152
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b100dd7c481f9a530800000000000000
+      internalID: 3866887307665408027
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: elfo_8
+      rect:
+        serializedVersion: 2
+        x: 852
+        y: 453
+        width: 29
+        height: 157
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c981cb1a3698c530800000000000000
+      internalID: 3875512655670249920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: elfo_9
+      rect:
+        serializedVersion: 2
+        x: 891
+        y: 439
+        width: 71
+        height: 160
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 683676f29e0978ea0800000000000000
+      internalID: -5870564258057067642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: elfo_10
+      rect:
+        serializedVersion: 2
+        x: 981
+        y: 447
+        width: 93
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7300b1a93180c1210800000000000000
+      internalID: 1304926872313462839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: elfo_11
+      rect:
+        serializedVersion: 2
+        x: 1101
+        y: 451
+        width: 82
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d679265c92245ac10800000000000000
+      internalID: 2064128751391905645
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: elfo_12
+      rect:
+        serializedVersion: 2
+        x: 1223
+        y: 461
+        width: 66
+        height: 111
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3de9a396ecb60a580800000000000000
+      internalID: -8817929536118546733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: elfo_13
+      rect:
+        serializedVersion: 2
+        x: 1319
+        y: 474
+        width: 56
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b54b4cd1965f4330800000000000000
+      internalID: 3697269003560633783
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: elfo_14
+      rect:
+        serializedVersion: 2
+        x: 1414
+        y: 427
+        width: 52
+        height: 141
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29a338472d5100ee0800000000000000
+      internalID: -1297012699040630126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: elfo_15
+      rect:
+        serializedVersion: 2
+        x: 1501
+        y: 285
+        width: 390
+        height: 510
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd316bb0e90bcc3b0800000000000000
+      internalID: -5490819652823673893
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: elfo_16
+      rect:
+        serializedVersion: 2
+        x: 739
+        y: 380
+        width: 25
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d0491468e2f252c0800000000000000
+      internalID: -4444222802335547183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: elfo_17
+      rect:
+        serializedVersion: 2
+        x: 765
+        y: 380
+        width: 18
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12f077f6077fa2650800000000000000
+      internalID: 6209047098562121505
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: elfo_18
+      rect:
+        serializedVersion: 2
+        x: 802
+        y: 380
+        width: 22
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d052e01d61667290800000000000000
+      internalID: -7893014175857618736
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: elfo_19
+      rect:
+        serializedVersion: 2
+        x: 827
+        y: 404
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24639621f9ecf9070800000000000000
+      internalID: 8115432236148930114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: elfo_20
+      rect:
+        serializedVersion: 2
+        x: 783
+        y: 380
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6e84e1113b900fe0800000000000000
+      internalID: -1224808463588880785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: elfo_21
+      rect:
+        serializedVersion: 2
+        x: 827
+        y: 381
+        width: 7
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8d7087300965d450800000000000000
+      internalID: 6112907518877400460
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: elfo_22
+      rect:
+        serializedVersion: 2
+        x: 835
+        y: 380
+        width: 19
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d37f9249664f7b50800000000000000
+      internalID: 6593065797396952021
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      elfo_0: -4515640293786877818
+      elfo_1: 1550283761117369492
+      elfo_10: 1304926872313462839
+      elfo_11: 2064128751391905645
+      elfo_12: -8817929536118546733
+      elfo_13: 3697269003560633783
+      elfo_14: -1297012699040630126
+      elfo_15: -5490819652823673893
+      elfo_16: -4444222802335547183
+      elfo_17: 6209047098562121505
+      elfo_18: -7893014175857618736
+      elfo_19: 8115432236148930114
+      elfo_2: 3578393309895483542
+      elfo_20: -1224808463588880785
+      elfo_21: 6112907518877400460
+      elfo_22: 6593065797396952021
+      elfo_3: -1997815705139742881
+      elfo_4: 211257275883805792
+      elfo_5: -5194843407545344820
+      elfo_6: 2671395840976446819
+      elfo_7: 3866887307665408027
+      elfo_8: 3875512655670249920
+      elfo_9: -5870564258057067642
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
